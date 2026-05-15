@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Editor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="4_1094_MIERCAN_MIHAI.css" />
+</head>
+<body style="background-color:lightblue">
+    <div class="container-fluid editor-container">
+        <div class="row">
+            <!-- Left Sidebar -->
+            <div class="col-3 sidebar d-flex flex-column">
+                <div class="col-3 text-controls d-flex flex-column">
+                    <input type="file" id="uploadImage" class="form-control mb-2">
+                    <h5>Effects</h5>
+                    <button class="btn btn-secondary mb-2" id="effect_negativ">Negative</button>
+                    <button class="btn btn-secondary mb-2" id="effect_old">Black and White</button>
+                    <button class="btn btn-secondary mb-2" id="effect_red">Red</button>
+                    <button class="btn btn-secondary mb-2" id="reset">Reset</button>
+
+                    <button class="btn btn-secondary mb-2" id="img_delete">Delete</button>
+
+                    <h5>Image size</h5>
+                    <input type="number" class="form-control mb-2" placeholder="Width" id="img_W">
+                    <input type="number" class="form-control mb-2" placeholder="Height" id="img_H">
+                    <button class="btn btn-success" id="savebtn">Save</button>
+                </div>
+            </div>
+                <!-- Canvas -->
+                <div class="col-6 canvas-container d-flex align-items-center justify-content-center ">
+                    <canvas id="imageCanvas"></canvas>
+                </div>
+
+                <!-- Right Sidebar -->
+            <div class="col-3 sidebar d-flex flex-column">
+                <!-- Text Controls -->
+                <div class="text-controls d-flex flex-column">
+                    <h5>Add text</h5>
+                    <input type="text" class="form-control mb-2" placeholder="Text" id="text_content">
+                    <input type="color" class="form-control mb-2" placeholder="Culoare" id="text_color">
+                    <input type="number" class="form-control mb-2" placeholder="Size (px)" id="text_size">
+                    <div class="row">
+                        <div class="col-6"><input type="number" class="form-control mb-2" placeholder="x" id="text_x"></div>
+                        <div class="col-6"><input type="number" class="form-control mb-2" placeholder="y" id="text_y"></div>
+                    </div>
+                    <div><button class="btn btn-primary" id="text_add">Add</button></div>
+                </div>
+
+                <!-- Histogram -->
+                <div class="histogram">
+                    <h5>Histogram</h5>
+                    <canvas id="histogramCanvas"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="4_1094_MIERCAN_MIHAI.js"></script>
+</body>
+</html>
